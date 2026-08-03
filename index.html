@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>XYZ Bank Customer Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body onload="trigger()">
+
+<div class="container">
+
+    <h1 id="hover">🏦 XYZ Bank</h1>
+
+    <h2>Welcome Customer!!</h2>
+
+    <p id="demo">
+
+        Follow the below steps to get your Diwali Coupon:
+
+        <br><br>
+
+        1. Enter your Customer ID.
+
+        <br>
+
+        2. Click on Validate Customer.
+
+        <br>
+
+        3. Click on Register.
+
+        <br>
+
+        4. Generate your coupon.
+
+    </p>
+
+    <button onclick="registerCustomer()">
+        Register
+    </button>
+
+    <br><br>
+
+    <label>Enter Customer ID</label>
+
+    <br>
+
+    <input
+        type="text"
+        id="custID"
+        placeholder="Enter Customer ID (e.g. XYZ12345)">
+
+    <br><br>
+
+    <button onclick="validateCustomer()">
+        Validate Customer
+    </button>
+
+    <button onclick="generateCoupon()">
+        Generate Coupon
+    </button>
+
+    <br><br>
+
+    <p id="result"></p>
+
+</div>
+
+</body>
+
+</html>
